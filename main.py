@@ -53,19 +53,19 @@ APK_BUTTONS = {
     "inline_keyboard": [
         [{
             "text": "DM FOR LOSS RECOVERY",
-            "url": "https://t.me/m/MfujVZgiZDc1",
+            "url": "https://t.me/m/AW3iVbpyOTA1",
             "icon_custom_emoji_id": "5465476962266934316",
             "style": "danger",
         }],
         [{
             "text": "REGISTRATION LINK",
-            "url": "https://www.dmplay20.com/#/register?invitationCode=25855773558",
+            "url": "https://www.dmplay12.com/#/register?invitationCode=458192035942",
             "icon_custom_emoji_id": "5231200819986047254",
             "style": "success",
         }],
         [{
             "text": "VIP GROUP",
-            "url": "https://t.me/+1gF7gwo62VU4NTU1",
+            "url": "https://t.me/+ewZ-Gp3TkIsxMGI1",
             "icon_custom_emoji_id": "5949775417274536507",
             "style": "primary",
         }],
