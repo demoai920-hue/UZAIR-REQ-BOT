@@ -64,8 +64,8 @@ APK_BUTTONS = {
             "style": "success",
         }],
         [{
-            "text": "VIP GROUP",
-            "url": "https://t.me/+ewZ-Gp3TkIsxMGI1",
+            "text": "GIFT CODE CENTER",
+            "url": "https://t.me/+sdWXZSm9oi5iMDRl",
             "icon_custom_emoji_id": "5949775417274536507",
             "style": "primary",
         }],
