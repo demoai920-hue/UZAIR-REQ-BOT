@@ -29,7 +29,7 @@ APK_POST_URL = "https://t.me/HARSHUREQASSETS/3"
 
 # Sent first by the account logged in through STRING_SESSION.
 INTRO_MESSAGE = (
-    'KITNE RUPEES KA LOSS HUA TUMHARA RECOVER KRNA CHAHTE HO?'
+    'KITNE RUPEES KA LOSS HUA TUMHARA RECOVER KRNA CHAHTE HO???'
 )
 
 # Bot message 1: welcome text. {name} is replaced with the requester's first name.
